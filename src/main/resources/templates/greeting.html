@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Getting Started: Serving Web Content</title>
+</head>
+<body>
+    <p th:text="|Hello, ${name}!|">Hello, World!</p>
+    <figure>
+        <img th:src="@{/images/penguin.jpg}" alt="A round cartoon penguin with a very confident smile" width="600" height="556" style="max-width: 100%; height: auto;">
+        <figcaption>oi oi oi<br>If you’re reading this, hi lol. I hope you won’t judge me for my choice of photo.</figcaption>
+    </figure>
+</body>
+</html>
